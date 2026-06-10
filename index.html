@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AG1 Consulting | Built For Moon Beauty Salon</title>
+<meta name="description" content="A simple way to turn the women searching for a salon in Sharjah into booked appointments at Moon Beauty Salon: fix what is quietly losing bookings, get found on Google, and let people book in one tap.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Built for Moon Beauty Salon, by AG1 Consulting">
+<meta property="og:description" content="Get found in Sharjah, fix the security warning losing you visitors, and let women book in one tap. Live in under 7 days.">
+<meta property="og:url" content="https://andrei170.github.io/moon-beauty-salon-hub/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Built for Moon Beauty Salon, by AG1 Consulting">
+<meta name="twitter:description" content="More booked appointments for Moon Beauty Salon, Sharjah.">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;&#x1F319;&lt;/text&gt;&lt;/svg&gt;">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --black: #000000; --surface: #0A0A0F;
+    --gold-1: #D4A84B; --gold-2: #B8922E; --gold-flat: #C9973A;
+    --white: #FFFFFF; --muted: #9A9AA5; --border: rgba(255,255,255,0.10);
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter','Open Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; background: var(--black); color: var(--white); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  .gold-text { background: linear-gradient(135deg, var(--gold-1), var(--gold-2)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+  nav { position: sticky; top: 0; z-index: 50; background: rgba(0,0,0,0.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 22px; max-width: 1080px; margin: 0 auto; }
+  .wordmark { font-weight: 800; font-size: 1.3rem; letter-spacing: 0.5px; }
+  .wordmark .ag { background: linear-gradient(135deg, var(--gold-1), var(--gold-2)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .wordmark .co { color: var(--white); font-weight: 800; }
+  .nav-cta { font-size: 0.82rem; font-weight: 700; text-decoration: none; color: var(--black); background: linear-gradient(135deg, var(--gold-1), var(--gold-2)); padding: 9px 18px; border-radius: 40px; white-space: nowrap; }
+  header.hero { padding: 90px 0 70px; text-align: center; position: relative; background: radial-gradient(circle at 50% 0%, rgba(201,151,58,0.10), transparent 55%); }
+  .badge { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--gold-flat); border: 1px solid rgba(201,151,58,0.4); border-radius: 40px; padding: 8px 18px; margin-bottom: 30px; }
+  .brand-row { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 26px; }
+  .brand-block { font-weight: 800; font-size: 1.8rem; letter-spacing: 0.5px; }
+  .brand-x { color: var(--muted); font-size: 1.4rem; font-weight: 400; }
+  header.hero h1 { font-size: clamp(1.9rem, 5vw, 3rem); font-weight: 800; line-height: 1.12; margin-bottom: 20px; }
+  header.hero p.sub { color: var(--muted); font-size: 1.1rem; max-width: 660px; margin: 0 auto; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 34px 18px; margin: 50px 0; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+  .stat { text-align: center; }
+  .stat .num { font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 800; line-height: 1; }
+  .stat .label { font-size: 0.82rem; color: var(--muted); margin-top: 10px; letter-spacing: 0.4px; }
+  .sec-head { text-align: center; margin: 70px 0 36px; }
+  .sec-head .eyebrow { font-size: 0.74rem; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: var(--gold-flat); }
+  .sec-head h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); font-weight: 800; margin-top: 12px; }
+  .acc { display: flex; flex-direction: column; gap: 16px; }
+  .card { background: rgba(10,10,15,0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,0.45); }
+  .acc-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 24px; cursor: pointer; user-select: none; }
+  .acc-head .left { display: flex; align-items: center; gap: 16px; }
+  .acc-num { flex-shrink: 0; width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.95rem; color: var(--black); background: linear-gradient(135deg, var(--gold-1), var(--gold-2)); }
+  .acc-head h3 { font-size: 1.08rem; font-weight: 800; }
+  .acc-icon { flex-shrink: 0; color: var(--gold-flat); font-size: 1.5rem; transition: transform 0.35s ease; line-height: 1; }
+  .card.open .acc-icon { transform: rotate(45deg); }
+  .acc-body { max-height: 0; overflow: hidden; transition: max-height 0.45s ease; }
+  .acc-inner { padding: 0 24px 26px; color: #D7D7DE; }
+  .acc-inner p { margin-bottom: 14px; }
+  .acc-inner p:last-child { margin-bottom: 0; }
+  .acc-inner strong { color: var(--white); }
+  .acc-inner .gold-label { color: var(--gold-flat); font-weight: 700; }
+  .item { border-left: 2px solid rgba(201,151,58,0.45); padding: 4px 0 4px 16px; margin-bottom: 18px; }
+  .item:last-child { margin-bottom: 0; }
+  .item .name { font-weight: 800; color: var(--white); display: block; margin-bottom: 4px; }
+  .item .hl { color: #C7C7D0; font-style: italic; }
+  .stack-list { list-style: none; }
+  .stack-list li { padding: 7px 0 7px 26px; position: relative; border-bottom: 1px solid rgba(255,255,255,0.05); }
+  .stack-list li:last-child { border-bottom: none; }
+  .stack-list li::before { content: "+"; position: absolute; left: 0; color: var(--gold-flat); font-weight: 800; }
+  .btn-link { display: inline-block; margin-top: 16px; text-decoration: none; font-weight: 700; font-size: 0.92rem; color: var(--black); background: linear-gradient(135deg, var(--gold-1), var(--gold-2)); padding: 13px 26px; border-radius: 40px; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+  .btn-link:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(201,151,58,0.3); }
+  .model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .model{background:rgba(10,10,15,0.7);border:1px solid var(--border);border-radius:14px;padding:24px 22px;}
+  .model .ic{color:var(--gold-flat);font-weight:800;font-size:0.74rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px;display:block;}
+  .model h4{font-size:1rem;font-weight:800;margin-bottom:8px;color:var(--white);}
+  .model p{color:var(--muted);font-size:0.92rem;margin:0;}
+  .scarcity{text-align:center;color:var(--gold-flat);font-weight:700;font-size:0.95rem;margin:28px auto 0;max-width:620px;}
+  .hub-faq{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+  .hub-faq .qa{background:rgba(10,10,15,0.6);border:1px solid var(--border);border-radius:12px;padding:20px 22px;}
+  .hub-faq .qa h4{font-size:1rem;font-weight:800;color:var(--white);margin-bottom:6px;}
+  .hub-faq .qa p{color:var(--muted);font-size:0.93rem;margin:0;}
+  .sticky-cta{display:none;}
+  .process-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .proc { background: rgba(10,10,15,0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid var(--border); border-radius: 16px; padding: 26px 24px; box-shadow: 0 12px 40px rgba(0,0,0,0.4); }
+  .proc .step { font-size: 0.78rem; font-weight: 800; letter-spacing: 1px; color: var(--gold-flat); margin-bottom: 12px; }
+  .proc h4 { font-size: 1.05rem; font-weight: 800; margin-bottom: 8px; }
+  .proc p { color: var(--muted); font-size: 0.95rem; }
+  .video-card { position: relative; display:block; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); margin: 6px 0 4px; min-height: 150px; text-decoration:none; background: linear-gradient(135deg, #2a1822, #0A0A0F); }
+  .video-card .play { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:60px; height:60px; border-radius:50%; background:rgba(201,151,58,0.94); color:#000; display:flex; align-items:center; justify-content:center; font-size:1.4rem; box-shadow:0 8px 24px rgba(0,0,0,0.4); }
+  .video-card .vlabel { position:absolute; left:0; right:0; bottom:0; background:linear-gradient(to top, rgba(0,0,0,0.82), transparent); color:#fff; font-size:0.86rem; font-weight:700; padding:26px 16px 13px; }
+  .flow { display: grid; gap: 10px; margin: 6px 0 4px; }
+  .flow .row { border-radius: 12px; padding: 16px 18px; font-size: 0.92rem; }
+  .flow .now { background: rgba(180,40,40,0.10); border: 1px solid rgba(200,70,70,0.35); }
+  .flow .new { background: rgba(201,151,58,0.10); border: 1px solid rgba(201,151,58,0.40); }
+  .flow .tag { display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+  .flow .now .tag { color: #e08585; }
+  .flow .new .tag { color: var(--gold-flat); }
+  .flow .steps { color: #D7D7DE; font-weight: 600; }
+  .flow .steps .arrow { color: var(--muted); font-weight: 400; padding: 0 6px; }
+  .cta-box { text-align: center; margin: 80px 0 60px; padding: 60px 30px; background: var(--surface); border: 1px solid rgba(201,151,58,0.25); border-radius: 22px; background-image: radial-gradient(circle at 50% 0%, rgba(201,151,58,0.12), transparent 60%); box-shadow: 0 24px 70px rgba(0,0,0,0.55); }
+  .cta-box h2 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); font-weight: 800; margin-bottom: 16px; }
+  .cta-box p { color: var(--muted); max-width: 560px; margin: 0 auto 30px; font-size: 1.08rem; }
+  .cta-box .btn-link { font-size: 1.05rem; padding: 16px 38px; margin-top: 0; }
+  footer { text-align: center; padding: 40px 0 60px; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+  footer .wordmark { font-size: 1.05rem; margin-bottom: 8px; }
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+  @media (max-width:720px){
+    .model-grid{grid-template-columns:1fr;}
+    body{padding-bottom:74px;}
+    .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(0,0,0,0.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--border);padding:12px 16px;}
+    .sticky-cta a{display:block;width:100%;text-align:center;color:var(--black);background:linear-gradient(135deg,var(--gold-1),var(--gold-2));font-weight:700;padding:14px;border-radius:40px;text-decoration:none;font-size:0.95rem;}
+  }
+  @media (max-width: 720px) { .stats { grid-template-columns: 1fr; gap: 24px; padding: 30px 18px; } .process-grid { grid-template-columns: 1fr; } .nav-cta { display: none; } header.hero { padding: 64px 0 50px; } .brand-block { font-size: 1.4rem; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="wordmark"><span class="ag">AG1</span> <span class="co">CONSULTING</span></div>
+    <a href="https://calendly.com/ag-copy/call-with-andrei" class="nav-cta">Book a Call</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge reveal">Built Exclusively For Moon Beauty Salon</span>
+    <div class="brand-row reveal">
+      <div class="brand-block"><span class="gold-text">AG1</span> <span style="color:var(--white)">CONSULTING</span></div>
+      <span class="brand-x">for</span>
+      <div class="brand-block" style="color:var(--white)">MOON BEAUTY SALON</div>
+    </div>
+    <h1 class="reveal">Turn the Women Searching for a Salon<br><span class="gold-text">Into Booked Appointments</span></h1>
+    <p class="sub reveal">You have served Sharjah since 1984 and you are known for your henna and bridal work. But a lot of the women looking for a salon right now never make it to your chair. Here is a simple way to get more of them booking with you. Built specifically for Moon Beauty Salon.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="stats reveal">
+    <div class="stat"><div class="num"><span data-count="6">0</span>+</div><div class="label">Hours of Research</div></div>
+    <div class="stat"><div class="num"><span data-count="4">0</span></div><div class="label">Custom Deliverables</div></div>
+    <div class="stat"><div class="num"><span data-count="2">0</span></div><div class="label">Live Pages</div></div>
+  </div>
+
+  <div class="sec-head reveal">
+    <div class="eyebrow">The Work</div>
+    <h2>Everything We Built For You</h2>
+  </div>
+
+  <div class="acc">
+
+    <!-- 1 GAPS -->
+    <div class="card reveal">
+      <div class="acc-head"><div class="left"><div class="acc-num">1</div><h3>3 Things Quietly Costing You Bookings</h3></div><span class="acc-icon">+</span></div>
+      <div class="acc-body"><div class="acc-inner">
+        <p>You do not have a demand problem. Forty years in Sharjah, a strong name in henna and bridal, and 14K following you. The gap is what happens when a woman tries to find you and book.</p>
+        <div class="item"><span class="name">1. Your website shows a scary warning before it even opens</span><span class="hl">Your site's security certificate is set up for the wrong web address, so most people get a red "your connection is not private" page first. Many leave before they ever see you. This is almost certainly happening without you knowing, and it quietly turns visitors away every day.</span></div>
+        <div class="item"><span class="name">2. The only way to book is to phone</span><span class="hl">A woman who finds you at 9pm and does not want to call simply books the salon that lets her tap "book now". Your competitors on the booking sites do exactly that, so they win her.</span></div>
+        <div class="item"><span class="name">3. You are hard to find, and your address is different everywhere</span><span class="hl">When women search "ladies salon Sharjah" or "henna Sharjah", booking sites and rivals show up around you, and your address shows up differently across Google and the listings, which confuses both customers and Google.</span></div>
+        <p style="margin-top:16px;"><span class="gold-label">The good news:</span> all three are fixable in days, not months. Here is what we built.</p>
+      </div></div>
+    </div>
+
+    <!-- 2 THE FIX -->
+    <div class="card reveal">
+      <div class="acc-head"><div class="left"><div class="acc-num">2</div><h3>The Fix: Get Found, Let Them Book in One Tap</h3></div><span class="acc-icon">+</span></div>
+      <div class="acc-body"><div class="acc-inner">
+        <p>One clean path from "I need a salon in Sharjah" to a booked appointment, with nothing scaring people off or making them wait on the phone.</p>
+        <div class="flow">
+          <div class="row now"><span class="tag">Your path now</span><span class="steps">woman searches for a salon<span class="arrow">&rarr;</span> finds a rival, or hits your security warning<span class="arrow">&rarr;</span> has to phone<span class="arrow">&rarr;</span> books somewhere else</span></div>
+          <div class="row new"><span class="tag">The new path</span><span class="steps">woman searches<span class="arrow">&rarr;</span> you show up clean on Google<span class="arrow">&rarr;</span> taps book now (online + WhatsApp)<span class="arrow">&rarr;</span> booked, even at 11pm</span></div>
+        </div>
+        <div class="item" style="margin-top:18px;"><span class="name">Fix the security warning</span><span class="hl">Your site loads normally, no red page, so the visitors you already earn actually reach you.</span></div>
+        <div class="item"><span class="name">Add real online and WhatsApp booking</span><span class="hl">Women book in one tap, day or night, instead of being told to call.</span></div>
+        <div class="item"><span class="name">Get found + clean up your listings</span><span class="hl">Show up for "ladies salon Sharjah" and "henna Sharjah", with one correct address everywhere so Google and customers trust you.</span></div>
+      </div></div>
+    </div>
+
+    <!-- 3 NURTURE -->
+    <div class="card reveal">
+      <div class="acc-head"><div class="left"><div class="acc-num">3</div><h3>Win Back the Women Who Are Not Ready Today</h3></div><span class="acc-icon">+</span></div>
+      <div class="acc-body"><div class="acc-inner">
+        <p>Not everyone books on the first visit to your page. A simple first-visit offer captures her number, then a few friendly WhatsApp messages bring her in, so you stop losing the ones who were just looking.</p>
+        <div class="item"><span class="name">1. A simple first-time offer</span><span class="hl">A small welcome offer on henna or a facial in exchange for her contact, so she does not just leave.</span></div>
+        <div class="item"><span class="name">2. A friendly reminder</span><span class="hl">A short WhatsApp nudge with your best work and an easy way to book.</span></div>
+        <div class="item"><span class="name">3. The seasons you own</span><span class="hl">Eid, weddings and Ramadan are your busiest henna and bridal moments. We make sure you are the salon they book then.</span></div>
+      </div></div>
+    </div>
+
+    <!-- 4 AUTHORITY -->
+    <div class="card reveal">
+      <div class="acc-head"><div class="left"><div class="acc-num">4</div><h3>Your Reputation, Shown Where They Look</h3></div><span class="acc-icon">+</span></div>
+      <div class="acc-body"><div class="acc-inner">
+        <p>Forty years and a feed full of beautiful henna and bridal work is your biggest advantage. Right now most of it lives on Instagram. We point that trust at the booking.</p>
+        <a class="video-card" href="https://www.instagram.com/moonbeautysalon/" target="_blank" rel="noopener">
+          <span class="play">&#9654;</span>
+          <span class="vlabel">Your henna and bridal work on Instagram (the proof we put to work)</span>
+        </a>
+        <p style="margin-top:14px;">The same work that wins compliments online is what the Google listing and the page carry, so a woman arrives at the booking already wanting you.</p>
+      </div></div>
+    </div>
+
+    <!-- 5 LANDING -->
+    <div class="card reveal">
+      <div class="acc-head"><div class="left"><div class="acc-num">5</div><h3>Landing Page Preview</h3></div><span class="acc-icon">+</span></div>
+      <div class="acc-body"><div class="acc-inner">
+        <p>A clean, single-purpose booking page for Moon Beauty Salon: it opens on your henna and bridal strength, shows your services, and sends everyone to one easy "book now" (online + WhatsApp). It is live and ready to view right now.</p>
+        <p><span class="gold-label">One honest note:</span> it is built in a soft rose-and-gold starting look because your live site is hard to read the exact colours from right now. Your real logo, colours and fonts get matched from your site before launch.</p>
+        <a href="https://andrei170.github.io/moon-beauty-salon-landing/" class="btn-link" target="_blank" rel="noopener">View the live landing page</a>
+      </div></div>
+    </div>
+
+    <!-- 6 NOTES -->
+    <div class="card reveal">
+      <div class="acc-head"><div class="left"><div class="acc-num">6</div><h3>Build Notes</h3></div><span class="acc-icon">+</span></div>
+      <div class="acc-body"><div class="acc-inner">
+        <p>A few choices so this lands clean and respects how you already work:</p>
+        <ul class="stack-list">
+          <li>The fixes are built to go live in under 7 days, not as a long project</li>
+          <li>We use only your own real story: serving Sharjah since 1984, your henna and bridal work. We did not print any award claim or review numbers, since those should be your words to confirm</li>
+          <li>The security-certificate fault is real and easy to miss from the inside; confirming it is step one</li>
+          <li>Your address shows up three different ways across listings; we set it to one correct version everywhere</li>
+          <li>Brand is a soft rose-and-gold starting point; your exact logo, colours and fonts get matched from your site before launch</li>
+          <li>This brings you more bookings on top of what you do now. It does not change how the salon runs</li>
+        </ul>
+      </div></div>
+    </div>
+
+  </div>
+
+  <!-- PROCESS -->
+  <div class="sec-head reveal">
+    <div class="eyebrow">How We Work</div>
+    <h2>Done For You. One Operator.</h2>
+  </div>
+
+  <div class="process-grid">
+    <div class="proc reveal"><div class="step">STEP 01</div><h4>Fix What Is Leaking</h4><p>Sort the security warning and set one correct address everywhere, so the visitors you already earn reach you.</p></div>
+    <div class="proc reveal"><div class="step">STEP 02</div><h4>Build The Booking</h4><p>The booking page, online plus WhatsApp booking, and a simple first-time offer, in your brand. Live in under 7 days.</p></div>
+    <div class="proc reveal"><div class="step">STEP 03</div><h4>Get You Found</h4><p>Show up on Google for "ladies salon Sharjah" and "henna Sharjah", and run simple local ads so more women find you.</p></div>
+    <div class="proc reveal"><div class="step">STEP 04</div><h4>You Do The Beauty, The Bookings Come</h4><p>More booked appointments land in your day. You start seeing it in the first week.</p></div>
+  </div>
+
+  <!-- HOW WE'D WORK -->
+  <div class="sec-head reveal">
+    <div class="eyebrow">How We'd Work</div>
+    <h2>Simple Terms. Skin In The Game.</h2>
+  </div>
+  <div class="model-grid">
+    <div class="model reveal"><span class="ic">The model</span><h4>A setup fee, then a simple monthly</h4><p>A one-time fee to fix and build it, then a simple monthly to get you found and keep the bookings coming. Real numbers on a quick call.</p></div>
+    <div class="model reveal"><span class="ic">One operator</span><h4>You deal with me, not a team</h4><p>I build and run it myself with smart tools. One point of contact, fast turnaround, nothing lost in handoffs.</p></div>
+    <div class="model reveal"><span class="ic">Proven</span><h4>0 to 172k, and over 1M generated</h4><p>One client went from nothing to over 172k with a setup like this. Over a million in client revenue, all run by one person.</p></div>
+  </div>
+  <p class="scarcity reveal">I only take on a handful of clients at a time, so I can stay hands-on with every build.</p>
+
+  <!-- HUB FAQ -->
+  <div class="sec-head reveal">
+    <div class="eyebrow">Straight Answers</div>
+    <h2>What You're Probably Wondering</h2>
+  </div>
+  <div class="hub-faq">
+    <div class="qa reveal"><h4>How much does this cost?</h4><p>A setup fee plus a simple monthly, scoped to what we build and run. We talk real numbers on a quick call once I understand your goals. No surprises.</p></div>
+    <div class="qa reveal"><h4>How fast can you build it?</h4><p>Fast. This hub and the page were built before we ever spoke. The fixes and booking go live in under 7 days.</p></div>
+    <div class="qa reveal"><h4>Do I need to change how the salon runs?</h4><p>No. This brings more women through the door. You and your team keep doing the henna, hair and beauty exactly as you do.</p></div>
+    <div class="qa reveal"><h4>Is the security warning really happening?</h4><p>Yes, and it is easy to miss from your own phone. Confirming and fixing it is the first thing we do, because it loses you visitors every day.</p></div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-box reveal">
+    <h2>Want more women booking with you?</h2>
+    <p>Everything above was built specifically for Moon Beauty Salon. Imagine the women searching for a salon in Sharjah finding you first and booking in one tap.</p>
+    <a href="https://calendly.com/ag-copy/call-with-andrei" class="btn-link" target="_blank" rel="noopener">Book a call with Andrei</a>
+    <p style="color:var(--muted);font-size:0.92rem;margin:14px auto 0;text-align:center;">Not ready for a call? Just reply and tell me what you think.</p>
+    <p style="color:var(--gold-flat);font-weight:700;font-size:0.9rem;margin:14px auto 0;text-align:center;letter-spacing:.02em;">Over 1M in client revenue generated. One operator.</p>
+  </div>
+
+</div>
+
+<div class="sticky-cta"><a href="https://calendly.com/ag-copy/call-with-andrei">Book a call with Andrei</a></div>
+
+<footer>
+  <div class="wordmark"><span class="ag gold-text">AG1</span> <span class="co">CONSULTING</span></div>
+  <div>High-ticket offers and marketing systems, done for you.</div>
+  <div style="margin-top:14px;"><a href="https://andrei170.github.io/ag1/" target="_blank" rel="noopener" style="color:var(--gold-flat);text-decoration:none;font-weight:600;font-size:0.9rem;letter-spacing:.02em;">andrei170.github.io/ag1</a></div>
+</footer>
+
+<script>
+  document.querySelectorAll('.acc-head').forEach(function(h){
+    h.addEventListener('click', function(){
+      var card = h.parentElement;
+      var body = card.querySelector('.acc-body');
+      var isOpen = card.classList.contains('open');
+      if (isOpen) { body.style.maxHeight = null; card.classList.remove('open'); }
+      else { card.classList.add('open'); body.style.maxHeight = body.scrollHeight + 'px'; }
+    });
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  function runCount(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var start = null, dur = 1100;
+    function step(ts){ if (!start) start = ts; var p = Math.min((ts - start) / dur, 1); el.textContent = Math.floor(p * target); if (p < 1) requestAnimationFrame(step); else el.textContent = target; }
+    requestAnimationFrame(step);
+  }
+  var countObserved = false;
+  var statObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting && !countObserved){ countObserved = true; document.querySelectorAll('[data-count]').forEach(runCount); } });
+  }, { threshold: 0.4 });
+  var statsEl = document.querySelector('.stats');
+  if (statsEl) statObserver.observe(statsEl);
+</script>
+</body>
+</html>
